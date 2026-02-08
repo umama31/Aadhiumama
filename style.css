@@ -1,0 +1,110 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  font-family:'Comic Sans MS',cursive;
+  overflow:hidden;
+}
+
+.box{
+  background:white;
+  padding:35px;
+  border-radius:35px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+h1{
+  color:#ff4b5c;
+  animation:beat 1.5s infinite;
+}
+
+@keyframes beat{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.1)}
+}
+
+.buttons{
+  margin-top:50px;
+  position:relative;
+  width:500px;
+  height:120px;
+}
+
+button{
+  padding:14px 28px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  position:absolute;
+}
+
+#yes{
+  background:red;
+  color:white;
+  left:20%;
+  position: left;
+}
+
+#no{
+  background:#ccc;
+  color: white;
+  left:20%;
+  position: right;
+}
+
+/* floating emoji */
+.emoji{
+  position:absolute;
+  font-size:32px;
+  animation:float 5s linear forwards;
+}
+
+@keyframes float{
+  from{transform:translateY(0);opacity:1}
+  to{transform:translateY(-150px);opacity:0}
+}
+
+/* final screen */
+.final-screen{
+  height:100vh;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+  color:whitesmoke;
+  padding: 30px;
+}
+
+/* heart image (ONLY created after YES) */
+.heart-img{
+  width: 200px;
+  height:240px;
+  background:url("assets/love.jpg") center/cover no-repeat;
+  clip-path:path(
+    "M130 230
+     C20 140,0 70,65 55
+     C100 40,130 70,130 70
+     C130 70,160 40,195 55
+     C260 70,240 140,130 230Z"
+  );
+  animation:zoom 1.5s ease;
+}
+
+@keyframes zoom{
+  from{transform:scale(0)}
+  to{transform:scale(1)}
+}
+
+.quote{
+  margin-top:20px;
+  font-size:18px;
+  max-width:300px;
+}
